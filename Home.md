@@ -9,5 +9,6 @@
 ----------------
 # 工具
 * [ss服务端搭建](https://github.com/solei1/solei1.github.io/wiki/ss%E6%9C%8D%E5%8A%A1%E7%AB%AF%E6%90%AD%E5%BB%BA)
+* [nc wget curl socat常用命令](https://github.com/solei1/solei1.github.io/wiki/nc-curl-wget-socat%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4)
 ----------------
 # 其他
