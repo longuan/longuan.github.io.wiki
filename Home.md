@@ -1,4 +1,6 @@
 # Python
+
+* [python中的排列组合](https://github.com/solei1/solei1.github.io/wiki/Python%E4%B8%AD%E7%9A%84%E6%8E%92%E5%88%97%E7%BB%84%E5%90%88)
 -----------
 # CTF
 ------------
