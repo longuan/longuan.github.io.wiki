@@ -4,6 +4,9 @@
 
 -----------
 # CTF
+
+* [web源码泄露及常见泄露文件](https://github.com/solei1/solei1.github.io/wiki/web%E6%BA%90%E7%A0%81%E6%B3%84%E9%9C%B2-%E5%8F%8A%E5%B8%B8%E8%A7%81%E6%95%8F%E6%84%9F%E6%96%87%E4%BB%B6%E5%88%97%E8%A1%A8)
+
 ------------
 # 信息安全
 
