@@ -12,6 +12,19 @@
 
 * [SSH端口转发](https://github.com/solei1/solei1.github.io/wiki/SSH%E7%AB%AF%E5%8F%A3%E8%BD%AC%E5%8F%91)
 
+
+
+
+
+
+
+------------
+
+# Linux
+
+* [kali开机进入字符界面](https://github.com/solei1/solei1.github.io/wiki/kali%E8%AE%BE%E7%BD%AE%E5%BC%80%E6%9C%BA%E5%90%AF%E5%8A%A8%E5%AD%97%E7%AC%A6%E7%95%8C%E9%9D%A2)
+
+
 ---------------
 # 读书笔记
 ----------------
