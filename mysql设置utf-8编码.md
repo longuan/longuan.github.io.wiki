@@ -13,3 +13,10 @@ init_connect='SET NAMES utf8'
  
 [mysql]
 default-character-set=utf8
+
+
+------------
+
+同时加上如下语句：
+
+mysql_query(“set names utf8″);
