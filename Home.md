@@ -15,14 +15,26 @@
 
 
 
-
-
-
 ------------
+
+# 编程
+
+
+* [动态规划](https://github.com/solei1/solei1.github.io/wiki/%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92)
+
+
+
+
+
+-----------------------------
+
 
 # Linux
 
 * [kali开机进入字符界面](https://github.com/solei1/solei1.github.io/wiki/kali%E8%AE%BE%E7%BD%AE%E5%BC%80%E6%9C%BA%E5%90%AF%E5%8A%A8%E5%AD%97%E7%AC%A6%E7%95%8C%E9%9D%A2)
+
+* [mysql设置utf8编码](https://github.com/solei1/solei1.github.io/wiki/mysql%E8%AE%BE%E7%BD%AEutf-8%E7%BC%96%E7%A0%81)
+
 
 
 ---------------
@@ -33,6 +45,9 @@
 * [ss服务端搭建](https://github.com/solei1/solei1.github.io/wiki/ss%E6%9C%8D%E5%8A%A1%E7%AB%AF%E6%90%AD%E5%BB%BA)
 
 * [nc wget curl socat常用命令](https://github.com/solei1/solei1.github.io/wiki/nc-curl-wget-socat%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4)
+
+* [nslookup && dig](https://github.com/solei1/solei1.github.io/wiki/nslookup-%E5%92%8C-dig-%E5%91%BD%E4%BB%A4%E7%9A%84%E4%BD%BF%E7%94%A8)
+
 
 ----------------
 # 其他
