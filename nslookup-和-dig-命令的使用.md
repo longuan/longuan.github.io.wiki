@@ -1,4 +1,4 @@
-## nslookup -q=any baidu.com 8.8.8.8
+## nslookup -type=any baidu.com 8.8.8.8
 
 其中any可以替换为mx，ns，A
 
@@ -6,6 +6,6 @@
 
 any可以替换成mx，ns，A
 
-### dig只显示结果  `dig +noall +answer baidu.com any`
+#### dig只显示结果  `dig  @dns baidu.com any +short`
 
-### dig追踪查询过程  `dig +trace www.baidu.com`
+#### dig追踪查询过程  `dig +trace www.baidu.com`
