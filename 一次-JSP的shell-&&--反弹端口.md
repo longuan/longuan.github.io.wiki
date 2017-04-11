@@ -65,6 +65,19 @@ http://192.168.56.101:8080/webshell/index.jsp 就是我们的shell页面
 
 ----------------------------------------------
 
+
+
+其实msf可以一套帮你做完，从上传到接管shell
+
+使用这个模块 exploit/multi/http/tomcat_mgr_upload
+
+
+
+
+
+--------------------------
+
+
 # Reverse Shell Cheat Sheet
 
 由于urlencode所以直接输入这里的命令并不得到shell
