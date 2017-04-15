@@ -1,0 +1,68 @@
+折腾过openSUSE，ubuntu，mint，arch之后，决定使用kali了
+
+## 常用软件
+
+- sublime `boxy theme、anaconda、emmet、markdowneditting、 omnimarkuppreviewer、sidebaremhancement、linter-php`
+- chrome `wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb`
+- virtualbox  顺带安装一下客户端增强功能的iso
+- 网易云音乐 https://www.yagami.info/kali-2-0-wang-yi-yun-an-zhuang-2/
+- googlepinyin `sudo apt-get install fcitx fcitx-googlepinyin`
+- vlc
+- docker https://termilus.com/blog/2016/11/04/how-to-install-docker-on-kali-linux/
+
+## jdk环境
+
+```
+sudo vim ~/.bashrc
+　文件的末尾追加下面内容:
+
+#set oracle jdk environment
+export JAVA_HOME=/usr/lib/jvm/jdk1.7.0_60  ## 这里要注意目录要换成自己解压的jdk 目录
+export JRE_HOME=${JAVA_HOME}/jre  
+export CLASSPATH=.:${JAVA_HOME}/lib:${JRE_HOME}/lib  
+export PATH=${JAVA_HOME}/bin:$PATH  
+
+　使环境变量马上生效source ~/.bashrc
+
+设置系统默认jdk 版本
+
+sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/jdk1.7.0_60/bin/java 300  
+sudo update-alternatives --install /usr/bin/javac javac /usr/lib/jvm/jdk1.7.0_60/bin/javac 300  
+sudo update-alternatives --install /usr/bin/jar jar /usr/lib/jvm/jdk1.7.0_60/bin/jar 300   
+sudo update-alternatives --install /usr/bin/javah javah /usr/lib/jvm/jdk1.7.0_60/bin/javah 300   
+sudo update-alternatives --install /usr/bin/javap javap /usr/lib/jvm/jdk1.7.0_60/bin/javap 300   
+　然后执行:
+
+sudo update-alternatives --config java
+```
+
+## sublime配置
+
+```
+{
+	"auto_find_in_selection": true,
+	"bold_folder_labels": true,
+	"color_scheme": "Packages/Boxy Theme/schemes/Boxy Yesterday.tmTheme",
+	"default_line_ending": "unix",
+	"dpi_scale": 1.0,
+	"draw_minimap_border": true,
+	"ensure_newline_at_eof_on_save": true,
+	"fade_fold_buttons": false,
+	"font_face": " DejaVu Sans mono",
+	"font_size": 15,
+	"highlight_line": true,
+	"highlight_modified_tabs": true,
+	"ignored_packages":
+	[
+		"Vintage"
+	],
+	"save_on_focus_lost": true,
+	"scroll_past_end": false,
+	"theme": "Boxy Yesterday.sublime-theme",
+	"translate_tabs_to_spaces": true,
+	"trim_automatic_white_space": true,
+	"trim_trailing_white_space_on_save": true,
+	"update_check": false,
+	"word_wrap": "true"
+}
+```
