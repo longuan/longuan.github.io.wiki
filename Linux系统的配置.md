@@ -9,6 +9,8 @@
 - googlepinyin `sudo apt-get install fcitx fcitx-googlepinyin`
 - vlc
 - docker https://termilus.com/blog/2016/11/04/how-to-install-docker-on-kali-linux/
+- docker后台运行 `docker run -d NAME/VERSION /etc/init.d/ssh start -D`
+
 
 ## jdk环境
 
