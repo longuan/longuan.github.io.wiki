@@ -10,4 +10,10 @@
 - apt-get update
 - apt-get install lib32z1 lib32ncurses5
 
- 
+## 安装node与npm
+
+- apt-get install nodejs
+- apt-get install nodejs-legacy
+- git clone git://github.com/npm/npm.git
+- cd npm
+- make install 
