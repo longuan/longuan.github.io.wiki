@@ -31,7 +31,7 @@
 
 # Linux
 
-* [kali开机进入字符界面](https://github.com/solei1/solei1.github.io/wiki/kali%E8%AE%BE%E7%BD%AE%E5%BC%80%E6%9C%BA%E5%90%AF%E5%8A%A8%E5%AD%97%E7%AC%A6%E7%95%8C%E9%9D%A2)
+* [kali Linux配置](https://github.com/solei1/solei1.github.io/wiki/kali%E8%AE%BE%E7%BD%AE%E5%BC%80%E6%9C%BA%E5%90%AF%E5%8A%A8%E5%AD%97%E7%AC%A6%E7%95%8C%E9%9D%A2)
 
 * [mysql设置utf8编码](https://github.com/solei1/solei1.github.io/wiki/mysql%E8%AE%BE%E7%BD%AEutf-8%E7%BC%96%E7%A0%81)
 
