@@ -1,0 +1,22 @@
+## zoomeye.org
+
+- `shift + /` 显示帮助
+- `app:` ： Name of component.
+- `ver:` ： Version of component.
+- `port:`： Open Port.
+- `os:`  ： Operating System.
+- `service:` ： Service field form analyze report.
+    - Public router: service:routersetup
+    - Camera: service:webcam
+    - For full list of services, see https://svn.nmap.org/nmap/nmap-services
+- `hostname:` ： Hostname field from analyze report. Example: hostname:google.com
+- Location
+    - country: Code of a country or territory.
+    - city: City name.
+    - For full list of standard country codes, see: https://en.wikipedia.org/wiki/Country_code
+- `ip:` ： Specify an IP address.
+- `site:` ：Site domain. Example: site:google.com
+- `title:` ： Title inside <title>. Example: title:Nginx
+- `keywords:` ： Keywords defined inside <meta name="Keywords">. Example: keywords:Nginx
+- `desc:` ： Description inside <meta name="description">. Example: desc:Nginx
+- `headers:` ： Headers in HTTP request. Example: headers:Server
