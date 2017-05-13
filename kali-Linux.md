@@ -17,3 +17,9 @@
 - git clone git://github.com/npm/npm.git
 - cd npm
 - make install 
+
+## 安装monaco字体
+
+- wget https://github.com/cstrap/monaco-font/blob/master/install-font-ubuntu.sh
+- chmod +x install-font-ubuntu.sh
+- sudo ./install-font-ubuntu.sh http://www.gringod.com/wp-upload/software/Fonts/Monaco_Linux.ttf
