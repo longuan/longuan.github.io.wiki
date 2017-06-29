@@ -1,7 +1,11 @@
-折腾过openSUSE，ubuntu，mint，arch之后，决定使用kali了
+折腾过openSUSE，ubuntu，mint，arch，kali之后，决定使用manjaro了
 
 ## 常用软件
 
+- typora   markdown编辑器
+- monaco   monaco字体
+- mpv      轻量级视频播放器
+- ida-pro 6.4
 - sublime `boxy theme、anaconda、emmet、markdowneditting、 omnimarkuppreviewer、sidebaremhancement、linter-php`
 - chrome `wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb`
 - virtualbox  顺带安装一下客户端增强功能的iso
@@ -11,6 +15,7 @@
 - docker https://termilus.com/blog/2016/11/04/how-to-install-docker-on-kali-linux/
 - docker后台运行 `docker run -d NAME/VERSION /etc/init.d/ssh start -D`
 - xfce4-screenshooter-plugin 截图，apt安装
+- scrot  命令行截图工具
 
 ## jdk环境
 
