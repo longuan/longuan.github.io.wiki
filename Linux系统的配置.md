@@ -2,8 +2,9 @@
 
 ## 常用软件
 
+- freetype https://sourceforge.net/projects/freetype/   https://www.freetype.org
 - typora   markdown编辑器
-- monaco   monaco字体
+- monaco   [monaco字体](https://github.com/fangwentong/dotfiles/raw/master/ubuntu-gui/fonts/Monaco.ttf)
 - mpv      轻量级视频播放器
 - ida-pro 6.4
 - sublime `boxy theme、anaconda、emmet、markdowneditting、 omnimarkuppreviewer、sidebaremhancement、linter-php`
