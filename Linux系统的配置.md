@@ -73,4 +73,12 @@ sudo update-alternatives --config java
 	"update_check": false,
 	"word_wrap": "true"
 }
+
+## 使用docker做开发环境
+
+主要使用docker的volumn, 在本机写代码, 在docker中运行
+
+
+
+
 ```
