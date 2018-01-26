@@ -79,6 +79,7 @@ sudo update-alternatives --config java
 主要使用docker的volumn, 在本机写代码, 在docker中运行
 
 
-
+- 保持容器后台运行方法之一:按 Ctrl + P + Q 退出容器
+- sudo docker run -d -p 2222:22 --name django -v /home/beatjean/Desktop/docker/django:/root ubuntu-ssh /usr/sbin/sshd -D
 
 ```
