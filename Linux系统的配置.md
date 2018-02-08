@@ -17,6 +17,8 @@
 - docker后台运行 `docker run -d NAME/VERSION /etc/init.d/ssh start -D`
 - xfce4-screenshooter-plugin 截图，apt安装
 - scrot  命令行截图工具
+- qpdfview  pdf查看器
+- persepolis download manager  aria2下载器的客户端
 
 ## jdk环境
 
