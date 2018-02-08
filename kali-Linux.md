@@ -23,3 +23,15 @@
 - wget https://github.com/cstrap/monaco-font/blob/master/install-font-ubuntu.sh
 - chmod +x install-font-ubuntu.sh
 - sudo ./install-font-ubuntu.sh http://www.gringod.com/wp-upload/software/Fonts/Monaco_Linux.ttf
+
+
+## neofetch
+
+```
+Theme: Adwaita [GTK2], Kali-X [GTK3]
+Icons: ElementaryXubuntu-dark [GTK2], Vibrancy-Kali [GTK3]
+Terminal: xfce4-terminal
+Terminal Font: Monospace 14
+Default Font: Sans
+Window Manager Title Font: DejaVu Sans Bold
+```
