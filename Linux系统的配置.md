@@ -19,6 +19,7 @@
 - scrot  命令行截图工具
 - qpdfview  pdf查看器
 - persepolis download manager  aria2下载器的客户端
+- calibre 电子书管理
 
 ## jdk环境
 
