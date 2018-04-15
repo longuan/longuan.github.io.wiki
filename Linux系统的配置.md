@@ -87,3 +87,23 @@ sudo update-alternatives --config java
 - 保持容器后台运行方法之一:按 Ctrl + P + Q 退出容器
 - sudo docker run -d -p 2222:22 --name django -v /home/beatjean/Desktop/docker/django:/root ubuntu-ssh /usr/sbin/sshd -D
 
+## 安装字体
+
+系统级
+```sh
+wget https://github.com/fangwentong/dotfiles/raw/master/ubuntu-gui/fonts/Monaco.ttf
+sudo mkdir -p /usr/share/fonts/custom
+sudo mv Monaco.ttf /usr/share/fonts/custom
+sudo chmod 744 /usr/share/fonts/custom/Monaco.ttf
+
+sudo mkfontscale  #生成核心字体信息
+sudo mkfontdir
+sudo fc-cache -fv
+```
+用户级
+```
+wget https://github.com/fangwentong/dotfiles/blob/ubuntu/fonts/Monaco.ttf?raw=true
+mkdir -p ~/.fonts
+mv Monaco.ttf ~/.fonts
+fc-cache -vf  #刷新系统字体缓存
+```
