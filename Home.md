@@ -51,7 +51,9 @@
 --------
 # PWN
 
-
+* [Canary bypass](https://github.com/solei1/solei1.github.io/wiki)
+* [binary学习指南](https://github.com/solei1/solei1.github.io/wiki/binary%E5%AD%A6%E4%B9%A0%E6%8C%87%E5%8D%97)
+* [fastbin attack](https://github.com/solei1/solei1.github.io/wiki/fastbin-attack)
 
 ----------------
 # 其他
