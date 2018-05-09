@@ -1,0 +1,1 @@
+docker run的时候加一个选项`--cap-add=SYS_PTRACE`
