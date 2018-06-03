@@ -20,7 +20,7 @@
 
 * [kali Linux配置](https://github.com/solei1/solei1.github.io/wiki/kali-Linux)
 * [mysql设置utf8编码](https://github.com/solei1/solei1.github.io/wiki/mysql%E8%AE%BE%E7%BD%AEutf-8%E7%BC%96%E7%A0%81)
-
+* [ssh使用指定证书&使用hydra爆破ssh](https://github.com/solei1/solei1.github.io/wiki/ssh_with_spec_key_and_hydra)
 
 
 ---------------
