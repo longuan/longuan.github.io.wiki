@@ -10,16 +10,16 @@
 - sublime `boxy theme、anaconda、emmet、markdowneditting、 omnimarkuppreviewer、sidebaremhancement、linter-php`
 - chrome `wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb`
 - virtualbox  顺带安装一下客户端增强功能的iso
-- 网易云音乐 https://www.yagami.info/kali-2-0-wang-yi-yun-an-zhuang-2/
 - googlepinyin `sudo apt-get install fcitx fcitx-googlepinyin`
 - vlc
 - docker https://termilus.com/blog/2016/11/04/how-to-install-docker-on-kali-linux/
-- docker后台运行 `docker run -d NAME/VERSION /etc/init.d/ssh start -D`
 - xfce4-screenshooter-plugin 截图，apt安装
 - scrot  命令行截图工具
 - qpdfview  pdf查看器
-- persepolis download manager  aria2下载器的客户端
 - calibre 电子书管理
+- franz 集成tg，wechat等等网页版的客户端聊天工具
+- vnote 笔记管理工具，makrdown，本地
+- gpick 取色器 `apt install gpick`
 
 ## jdk环境
 
