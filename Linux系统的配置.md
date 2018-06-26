@@ -107,3 +107,30 @@ mkdir -p ~/.fonts
 mv Monaco.ttf ~/.fonts
 fc-cache -vf  #刷新系统字体缓存
 ```
+
+## neofetch
+
+```
+..............                                     beatjean@kka 
+            ..,;:ccc,.                             ------------ 
+          ......''';lxO.                           OS: Kali GNU/Linux Rolling x86_64 
+.....''''..........,:ld;                           Host: Aspire E5-572G V1.02 
+           .';;;:::;,,.x,                          Kernel: 4.16.0-kali2-amd64 
+      ..'''.            0Xxoc:,.  ...              Uptime: 9 mins 
+  ....                ,ONkc;,;cokOdc',.            Packages: 2845 
+ .                   OMo           ':ddo.          Shell: bash 4.4.23 
+                    dMc               :OO;         Resolution: 1920x1080 
+                    0M.                 .:o.       DE: Xfce 
+                    ;Wd                            WM: Xfwm4 
+                     ;XO,                          WM Theme: Materia-light-compact 
+                       ,d0Odlc;,..                 Theme: Materia-light-compact [GTK2], Kali-X [GTK3] 
+                           ..',;:cdOOd::,.         Icons: Numix-Light [GTK2], Vibrancy-Kali [GTK3] 
+                                    .:d;.':;.      Terminal: xfce4-terminal 
+                                       'd,  .'     Terminal Font: Monospace 14 
+                                         ;l   ..   CPU: Intel i5-4210M (4) @ 3.200GHz 
+                                          .o       GPU: NVIDIA GeForce 840M 
+                                            c      GPU: Intel 4th Gen Core Processor 
+                                            .'     Memory: 1084MiB / 7870MiB 
+                                             . 
+                                                                           
+```
