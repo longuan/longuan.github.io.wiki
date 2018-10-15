@@ -134,3 +134,7 @@ fc-cache -vf  #刷新系统字体缓存
                                              . 
                                                                            
 ```
+
+## 烤机
+
+`while true; do time  echo "scale=5000; 4*a(1)" | bc -l -q; done`
