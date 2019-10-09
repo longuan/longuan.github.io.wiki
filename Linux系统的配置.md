@@ -90,9 +90,13 @@ sudo update-alternatives --config java
 ## 安装字体
 
 window manager -- title font : Noto Sans CJK SC Black
+
 Appearance style: Adwaita
+
 Appearance icons: Papirus-light
+
 Appearance fonts: DejaVu Sans Book
+
 
 
 
