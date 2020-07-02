@@ -18,3 +18,4 @@ socat file:`tty`,raw,echo=0 tcp-listen:4444
 ```
 
 https://www.4hou.com/technology/6248.html
+https://fireshellsecurity.team/restricted-linux-shell-escaping-techniques/
